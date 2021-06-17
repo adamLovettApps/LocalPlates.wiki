@@ -1,1 +1,5 @@
-![Database Schema](C:\Users\Profe\Downloads\image.png)
+## 'users'
+| Column Name | Data Type | details    |
+|-------------|-----------|------------|
+| id          | integer   |PK, not null|
+|username     | string    | unique, not null |
