@@ -1,1 +1,1 @@
-![LocalPlates Database Schema](https://files.slack.com/files-pri/T03GU501J-F0258LMEW78/image.png)
+![Database Schema](C:\Users\Profe\Downloads\image.png)
