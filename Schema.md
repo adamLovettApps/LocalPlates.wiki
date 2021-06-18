@@ -8,7 +8,7 @@
 |hashedPassword|string, binary|not null|
 |email|string|unique, not null|
 |profilePhoto| string| |
-|accountType| boolean | |
+|isOwner| boolean | |
 
 
 ## restaurants
@@ -31,24 +31,16 @@
 |id|integer|PK, not null|
 |photo|string|not null|
 |restaurantId|integer|FK (restaurant.id), not null|
+|caption| string| |
 
 
-## menus
+## menu_photos
 | Column Name | Data Type | Constraints|
 |-----|----|------|
 |id|integer|PK, not null|
-|name|string|not null|
-|restaurantId|integer|FK (restaurant.id)|
-
-
-## menu_items
-| Column Name | Data Type | Constraints|
-|-----|----|------|
-|id|integer|PK, not null|
-|menuId|integer|FK (menu.id), not null|
-|name|string|not null|
-|description|text|not null|
-|price|float|not null|
+|photo|string|not null|
+|restaurantId|integer|FK (restaurant.id), not null|
+|updatedAt| timestamp|not null
 
 
 ## reviews
@@ -61,6 +53,8 @@
 |stars|integer|not null|
 |title| string| not null|
 |image| string| |
+|createdAt|timestamp|not null|
+|updatedAt|timestamp|not null|
 
 
 ## favorites
@@ -78,30 +72,25 @@
 |restaurantId| integer| FK (restaurant.id), not null|
 |userId| integer|FK (user.id), not null|
 |bookedAt| timestamp| not null|
+|confirmationStatus|integer| not null|
+|partySize|integer|not null|
+|time| integer| not null|
+|date|string|not null|
 
 
-## tables
+
+## tags
 | Column Name | Data Type | Constraints|
 |-----|----|------|
 |id|integer|PK, not null|
-|restaurantId| integer| FK (restaurant.id), not null|
-|capacity|integer|not null|
+|type| string| unique, not null|
 
 
-## time_blocks
+## restaurant_tags
 | Column Name | Data Type | Constraints|
 |-----|----|------|
 |id|integer|PK, not null|
-|startTime|integer|not null|
-|bookingId|integer|FK (booking.id), not null|
-|dayOfTheWeek|integer|not null|
-|restaurantOpen|boolean|not null|
-
-## table_time_blocks
-| Column Name | Data Type | Constraints|
-|-----|----|------|
-|id|integer|PK, not null|
-|tableId| integer| FK (table.id), not null|
-|timeblockId| integer| FK (timeblock.id), not null|
+|tagId| integer| FK (tag.id), not null|
+|restaurantId| integer| FK (restaurant.id)|
 
 
