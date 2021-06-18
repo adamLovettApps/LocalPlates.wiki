@@ -9,25 +9,19 @@
 
 * Secure Sign In:
   * As a registered regular user or restaurant owner, I should be able to sign in using my email address and password.
-  * As a registered regular user or restaurant owner, my password should be matched against a salted and hashed password on the user table.
 
 * Failed Sign In:
   * As any type of user, I should be redirected to the sign in page with an error message displayed when I input a username and password combination that do not match the database.
 
 ## Restaurants:
 * Modify Restaurants:
-  * As a logged in  restaurant owner user, I should be able to update the restaurant name, address, city, state, zip code, and phone number, add and remove photos from my restaurant page, adjust restaurant hours, add/remove/modify my restaurant menus, and hide my restaurant listing.
+  * As a logged in  restaurant owner, I should be able to update the restaurant name, address, city, state, zip code, and phone number, add and remove photos from my restaurant page, adjust restaurant hours, add/remove/modify my restaurant menus, and hide my restaurant listing.
 
 * Search Restaurants:
-  * As a logged in or logged out regular user, I should be able to search for restaurants by name.
-  * STRETCH: As a logged in or logged out regular user, I should be able to browse restaurants by cuisine tags.
-* Track Table Availability:
-  * As a restaurant user I can assign a group to a specific table when I receive a reservation.
-  * As a restaurant user I can assign “walk-in” diners to a table without reservation.
-  * As a restaurant user I can also manually empty tables.
+  * As a logged in or logged out regular user, I should be able to search for restaurants by name and tags.
 
 * View Restaurants:
-  * As a logged in or logged out regular user, I should be able to view restaurant pages, including the restaurant’s location, hours, photos, and menus.
+  * As a logged in or logged out regular user, I should be able to view restaurant pages, including the restaurant’s location, hours, photos, reviews, etc.
 
 ## Reservations:
 * Make Reservations:
@@ -69,12 +63,12 @@
 
 
 
-## Cuisine Tags:
+##  Tags:
 * Adding Tags:
-  * As a logged in restaurant owner user, I should be able to add cuisine tags to my restaurant.
+  * As a logged in restaurant owner user, I should be able to add tags to my restaurant.
 
 * Removing Tags:
-  * As a logged in restaurant owner user, I should be able to remove cuisine tags from my restaurant.
+  * As a logged in restaurant owner user, I should be able to remove tags from my restaurant.
 
 * Browse by Tags:
   * As a logged in or logged out regular user, I should be able to supply tags to limit my results when I browse restaurants.
