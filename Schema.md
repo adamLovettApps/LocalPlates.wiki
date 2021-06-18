@@ -1,4 +1,6 @@
-## 'users'
+# Tables
+
+## users
 | Column Name | Data Type | Contraints|
 |-------------|-----------|------------|
 | id          | integer   |PK, not null|
@@ -9,6 +11,18 @@
 |accountType| boolean | |
 
 
-## "restaurants'
+## restaurants
 | Column Name | Data Type | Constraints|
 |-----|----|------|
+|id|integer|PK, not null|
+|name|string|not null|
+|address| string| not null|
+|city| string| not null|
+|state|string|not null|
+|zip|integer| not null|
+|phoneNumber|integer| not null|
+|owner|integer|FK (users.id), not null|
+|hours|string|not null|
+
+
+##
